@@ -1,0 +1,58 @@
+import { CONTACT_INFO } from "../constants";
+import PhoneLineIcon from "remixicon-react/PhoneLineIcon";
+import MailLineIcon from "remixicon-react/MailLineIcon";
+import MapPinLineIcon from "remixicon-react/MapPinLineIcon";
+
+const ContactUs = () => {
+    return (
+        <section className="max-w-7xl mx-auto" id="contact">
+            <div className="my-20">
+                <h2 className="text-xl lg:text-3xl tracking-tight text-center uppercase mb-12">
+                    Contact Us
+                </h2>
+                <p className="max-w-2xl textlg mb-12 text-center mx-auto">
+                    {CONTACT_INFO.text}
+                </p>
+
+                <div className="flex flex-col lg:flex-row justify-around mx-4">
+                    <div className="flex mg-8 lg:mb-0">
+                        <PhoneLineIcon className="text-3xl mr-4" />
+                        <div>
+                            <p className="text-lg font-semibold">
+                                {CONTACT_INFO.phone.label}
+                            </p>
+                            <p className="text-neutral-600">
+                                {CONTACT_INFO.phone.value}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="flex mg-8 lg:mb-0">
+                        <MailLineIcon className="text-3xl mr-4" />
+                        <div>
+                            <p className="text-lg font-semibold">
+                                {CONTACT_INFO.email.label}
+                            </p>
+                            <p className="text-neutral-600">
+                                {CONTACT_INFO.email.value}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="flex">
+                        <MapPinLineIcon className="text-3xl mr-4" />
+                        <div>
+                            <p className="text-lg font-semibold">
+                                {CONTACT_INFO.address.label}
+                            </p>
+                            <p className="text-neutral-600">
+                                {CONTACT_INFO.address.value}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    )
+}
+export default ContactUs;
